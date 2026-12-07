@@ -1,0 +1,61 @@
+[
+ {
+  "name": "Pandora – tienda oficial en línea",
+  "kind": "Oficial · en línea",
+  "official": true,
+  "note": "Envía a todo México (DHL, hasta 5 días hábiles). Cambios en boutiques Pandora autorizadas.",
+  "url": "https://mx.pandora.net/es/"
+ },
+ {
+  "name": "Pandora – boutiques y módulos en Monterrey",
+  "kind": "Oficial · física",
+  "official": true,
+  "note": "15 puntos de venta según el localizador oficial de Pandora (incluye boutiques propias, kioscos, aeropuerto y shop-in-shops en Liverpool):",
+  "locations": [
+   "Pandora @ Liverpool Esfera Monterrey — Esfera City Center, Carr Nacional No. 245, 64984 Monterrey, N.L.",
+   "Pandora @ Kiosk Punto Valle — Rio Missouri 555, Del Valle, 66220 San Pedro Garza García, N.L.",
+   "Pandora @ Esfera City Center – Store # 951 — Carretera Nacional km #268 Local 2D-10 La Rioja",
+   "Pandora @ Liverpool Monterrey — Av Insurgentes 2500, Vista Hermosa, 64620",
+   "Pandora @ Fashion Drive - Store #804 — Av. Diego Rivera 1000, Zona Loma Larga Oriente, Local FD-138 Colonia Residencial San Agustin, San Pedro Garza Garcia",
+   "Pandora @ Cumbres — Hacienda Peñuelas #6771 Residencial Cumbres las Palmas",
+   "Pandora @ Las Plazas Monterrey Outlets — Av. Manuel L. Barragán 220, Joyas de Anahuac, 66054 Monterrey, N.L. Local/space number DNA. Las Plazas Monterrey Outlets",
+   "Pandora @ Liverpool Monterrey Valle — Av Lázaro Cárdenas 1000, Valle del Mirador",
+   "Maxima Distincion @  Monterrey PG — Av. Insurgentes, 2500, Local-166 Col. Vista Hermosa",
+   "Pandora @ MTY Airport - Terminal A — Carr. Miguel Aleman KM 24",
+   "Pandora @ Paseo La Fe - Store #870 — Av. Miguel Alemán 200, Local A-57 Sin Nombre de Col 34, San Nicolás de los Garza",
+   "Pandora @ MTY Airport-Terminal B — Carretera Miguel Aleman km 24",
+   "Pandora @ Liverpool Monterrey la Fe — Av. Las Torres Sur 200 Miguel Alemán 66470 Monterrey Nuevo León",
+   "Pandora @ Liverpool Cumbres — Avenida Hacienda de Peñuelas 8681, Bosques de Las Cumbres, 64619 Monterrey, Nuevo León",
+   "Pandora @ Kiosk Galerias Valle Oriente — Av. Lázaro Cárdenas No. 1000, col. Valle del Mirador, Monterrey, Nuevo León, México."
+  ],
+  "url": "https://stores.pandora.net/es-mx/mx-nle/monterrey/"
+ },
+ {
+  "name": "Liverpool",
+  "kind": "Distribuidor autorizado · en línea + física",
+  "official": true,
+  "note": "Vende Pandora en liverpool.com.mx con envío a domicilio o recoger en tienda; tiene módulos Pandora en Liverpool Valle, Insurgentes, Cumbres, Esfera y La Fe (ver lista de arriba). Todos los precios de esta lista se tomaron de liverpool.com.mx o mx.pandora.net.",
+  "url": "https://www.liverpool.com.mx/tienda?s=pandora"
+ },
+ {
+  "name": "El Palacio de Hierro",
+  "kind": "Tienda departamental · en línea + física",
+  "official": true,
+  "note": "Vende charms y brazaletes Pandora en línea (envío gratis arriba de $399). Tienda Monterrey: Av. José Vasconcelos 402, Paseo San Pedro, San Pedro Garza García · 81 8173 2200. Confirma existencias por tienda.",
+  "url": "https://www.elpalaciodehierro.com/"
+ },
+ {
+  "name": "Mercado Libre – Pandora",
+  "kind": "Distribuidor autorizado · en línea",
+  "official": true,
+  "note": "El localizador de Pandora lista 'Pandora @ Mercado Libre Mexico' como distribuidor autorizado. Compra solo en la tienda oficial Pandora dentro de Mercado Libre, no a vendedores sueltos. (La liga es la ficha del distribuidor en el localizador de Pandora.)",
+  "url": "https://stores.pandora.net/es-mx/mx-mex/tultitlan/joyeria-pandora-mx014b6655.html"
+ },
+ {
+  "name": "Amazon México",
+  "kind": "Revendedores (no oficial)",
+  "official": false,
+  "note": "Hay piezas Pandora vendidas por terceros o importadas. Pandora no lista a Amazon como distribuidor autorizado: revisa vendedor, garantía y desconfía de precios muy bajos.",
+  "url": "https://www.amazon.com.mx/s?k=pandora+charm"
+ }
+]
