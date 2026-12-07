@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard · Wishlist Pandora</title><meta name="robots" content="noindex"><link rel="stylesheet" href="styles.css"></head><body>
+<header class="hero"><h1>LO QUE ELIGIÓ 💗</h1><p>Sus favoritos, con precio, tienda y liga para comprar.</p><div class="namebox"><button class="btn ghost" id="ref">Actualizar</button><button class="btn" id="copy">Copiar lista</button></div></header>
+<div class="dash" id="d">Cargando…</div><div class="toast" id="toast"></div>
+<script src="config.js"></script><script>
+const $=s=>document.querySelector(s);const fmt=n=>'$'+Number(n).toLocaleString('es-MX',{maximumFractionDigits:2});const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const k=new URLSearchParams(location.search).get('k')||'';let TXT='';
+async function load(){const d=$('#d');if(!k){d.innerHTML='<p class="empty">Falta la clave en la liga (?k=…)</p>';return}
+ const [cat,r]=await Promise.all([fetch('catalog.json').then(r=>r.json()),fetch(WL.url+'/rest/v1/rpc/get_all_wishlists',{method:'POST',headers:{apikey:WL.key,'Content-Type':'application/json'},body:JSON.stringify({p_key:k})}).then(async r=>({ok:r.ok,j:await r.json()}))]);
+ if(!r.ok){d.innerHTML=`<p class="empty">${esc(r.j.message||'Error')}</p>`;return}
+ const C=Object.fromEntries(cat.items.map(i=>[i.id,i]));const U=(r.j||[]).sort((a,b)=>String(b.updated_at).localeCompare(String(a.updated_at)));
+ if(!U.length){d.innerHTML='<p class="empty">Todavía no ha elegido nada. Pásale la liga principal 💗</p>';return}
+ TXT='';d.innerHTML=U.map(u=>{const its=u.items.map(x=>({...x,p:C[x.id]})).filter(x=>x.p);const tot=its.reduce((s,x)=>s+x.p.price,0);
+  const nb=its.filter(x=>x.p.type==='pulsera').length,nc=its.length-nb;
+  TXT+=`Favoritos de ${u.name} (${its.length})\n`+its.map(x=>`- ${x.p.name} · ${fmt(x.p.price)} · ${x.p.stores[0].name} · ${x.p.stores[0].url}${x.note?' · Nota: '+x.note:''}`).join('\n')+`\nTotal: ${fmt(tot)}\n\n`;
+  return `<div class="u"><h2>${esc(u.name)}</h2><div class="m st">Última actualización: ${new Date(u.updated_at).toLocaleString('es-MX',{timeZone:'America/Mexico_City'})}</div>
+  <div class="sum"><span>${nb} pulseras</span><span>${nc} charms</span><span>Total ${fmt(tot)}</span></div>
+  ${its.map(x=>`<div class="it"><img src="${esc(x.p.img)}" referrerpolicy="no-referrer" alt=""><div class="t"><div class="tag">${x.p.type==='pulsera'?'Pulsera':'Charm'} · ${esc(x.p.collection)}</div><div class="n">${esc(x.p.name)}</div><div class="m"><b>${fmt(x.p.price)}</b> · ${x.p.stores.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join(' · ')}</div>${x.note?`<div class="q">📝 ${esc(x.note)}</div>`:''}</div></div>`).join('')}
+  <div class="tot"><span>Total si le regalas todo</span><span>${fmt(tot)}</span></div></div>`}).join('')}
+$('#ref').onclick=load;$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(TXT);t('Lista copiada')}catch(e){t('No se pudo copiar')}};
+function t(x){const e=$('#toast');e.textContent=x;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)}
+load();
+</script></body></html>
