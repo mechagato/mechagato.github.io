@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mi wishlist Pandora 💗</title><meta name="description" content="Elige tus pulseras y charms Pandora favoritos">
+<link rel="stylesheet" href="styles.css"><meta name="theme-color" content="#f7e4e9"><meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💗</text></svg>">
+</head><body>
+<header class="hero">
+  <h1>MI WISHLIST PANDORA</h1>
+  <p>Hola 💗 Aquí están pulseras y charms Pandora originales que se consiguen en Monterrey. Toca el corazón en los que más te gusten (y si quieres, deja una nota: color, talla, por qué te gusta). Todo se guarda solito.</p>
+  <div class="namebox"><input id="name" placeholder="Tu nombre" autocomplete="given-name" maxlength="40"><button class="btn" id="saveName">Empezar</button></div>
+</header>
+<div class="filters">
+  <div class="chips" id="typeChips"></div>
+  <div class="chips" id="colChips"></div>
+  <div class="row">
+    <input id="q" type="search" placeholder="Buscar (ej. corazón, Minnie, letra M)">
+    <select id="price"><option value="">Cualquier precio</option><option value="0-800">Hasta $800</option><option value="800-1300">$800 – $1,300</option><option value="1300-2000">$1,300 – $2,000</option><option value="2000-3000">$2,000 – $3,000</option><option value="3000-99999">Más de $3,000</option></select>
+    <select id="store"><option value="">Todas las tiendas</option></select>
+    <select id="sort"><option value="">Orden: destacados</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select>
+  </div>
+</div>
+<div class="count" id="count"></div>
+<main class="grid" id="grid"></main>
+<section class="where" id="where"></section>
+<div class="bar"><div><b id="favN">0</b> favoritos · <span id="favT">$0</span><div class="s" id="saveS">Escribe tu nombre para guardar</div></div><button class="btn" id="onlyFav">Ver mis favoritos</button></div>
+<div class="toast" id="toast"></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
